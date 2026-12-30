@@ -1,2 +1,3 @@
 2026-12-30T13:56:00Z start 1:ad10480150477c015f92f94dffa0abf0a049317f85f44bcb5c5040e975a2eb2a operator=owner reviewer=manual
 2026-12-30T13:56:54.099Z resume-claim 1:ad10480150477c015f92f94dffa0abf0a049317f85f44bcb5c5040e975a2eb2a operator=host reviewer=host-cycle-f23f3f73370d07ac8a25923a9380e72e
+2026-12-30T13:57:01.891Z controlled-stop 2:516f8514b5a636af848ffc311676ce7e06534657439804bf0e3ad1a6d9daed4d operator=host reviewer=host-cycle-f23f3f73370d07ac8a25923a9380e72e
